@@ -23,7 +23,7 @@ Gemma 3 4B drafts the report. Python code then compares each fact with the origi
 - **Tuning:** three scenarios were used to improve the tool, rising from 8/17 to 15/17. The fourth was not, and passed 6 of 6.
 - **Known failures:** with very vague notes, the model listed a fragment as a step and the app's name as the environment.
 - **Priority:** the model suggested P1 for all four scenarios, so its priority suggestions need particular care.
-- **Automated tests:** 22 passed locally. GitHub Actions is set up but has not run yet.
+- **Automated tests:** 22 passed locally. GitHub Actions runs the same tests on Ubuntu and Windows; see the [latest runs](https://github.com/tahreemfatimaTF/DefectAssist-AI/actions/workflows/ci.yml).
 
 No time savings were measured, so none are claimed.
 
@@ -33,7 +33,7 @@ All test data is invented. Notes are processed on the same computer. A scan cove
 
 ## Limitations
 
-The checks compare words rather than meaning, the evaluation is very small, and severity and priority are only suggestions. A person must review each report.
+The checks compare words rather than meaning, the evaluation is very small, and the tool can miss invented details. **Severity and priority are AI suggestions that a person must review before use**, along with the rest of the report.
 
 ## Try it
 

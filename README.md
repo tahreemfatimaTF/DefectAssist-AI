@@ -1,5 +1,7 @@
 # DefectAssist AI
 
+[![CI](https://github.com/tahreemfatimaTF/DefectAssist-AI/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/tahreemfatimaTF/DefectAssist-AI/actions/workflows/ci.yml)
+
 DefectAssist AI turns rough QA bug notes into structured defect reports. It runs entirely on your own computer, using Python and Gemma 3 4B through Ollama.
 
 **Purpose:** testers often jot down notes that leave out the version, the expected result or the exact steps. Asking an AI to tidy them up can hide those gaps behind plausible guesses. DefectAssist checks the AI's answer against the original notes and marks what is absent as **Needs clarification**.
@@ -13,6 +15,12 @@ DefectAssist AI turns rough QA bug notes into structured defect reports. It runs
 - Scores each report against a 10-point completeness checklist.
 - Exports to Markdown and JSON from a local web dashboard. There is also a command line.
 - Warns when notes seem to contain an email address, URL, ticket key or credential.
+
+## Human review required
+
+**Severity and priority are AI suggestions, not decisions. A person must review both, and change them where needed, before a report is filed or used for triage.**
+
+In our evaluation the model suggested P1 for every scenario, and rated a bug with a known workaround as High when its own scale calls that Medium. The rest of the report needs review too, because the automatic checks can miss errors.
 
 ## Architecture
 
@@ -41,11 +49,13 @@ The checks are ordinary Python, not a second AI call:
 3. An expected result is kept only if the matching sentence says what *should* happen.
 4. If the model misses the frequency, a common phrase such as "4 out of 5 tries" is quoted directly from the notes.
 
-## Installation
+## Setup
 
 You need Python 3.10 or later and [Ollama](https://ollama.com). There are no Python packages to install.
 
 ```
+git clone https://github.com/tahreemfatimaTF/DefectAssist-AI.git
+cd DefectAssist-AI
 ollama pull gemma3:4b
 ```
 
@@ -154,7 +164,7 @@ All 22 automated tests passed locally on Windows with Python 3.13.
 
 ## CI status
 
-The GitHub Actions workflow runs the unit tests and privacy scan on Ubuntu and Windows with Python 3.10 and 3.13. **It has not run yet**, because the repository has not been pushed. CI does not run the AI model; its tests use fixed model answers.
+The GitHub Actions workflow runs the unit tests and privacy scan on Ubuntu and Windows with Python 3.10 and 3.13. The badge at the top shows the latest result on `main`. CI does not run the AI model; its tests use fixed model answers.
 
 ## Privacy
 
@@ -166,7 +176,7 @@ The GitHub Actions workflow runs the unit tests and privacy scan on Ubuntu and W
 ## Limitations
 
 - The checks compare words, not meaning. They can miss a reversed meaning, a wrong step order, or an invented detail within an otherwise matching sentence. They can also remove a correct paraphrase.
-- Severity and priority are suggestions. Their reasons are checked only for invented numbers, and can be thin or wrong.
+- Severity and priority always need human review. Their reasons are checked only for invented numbers, and can be thin or wrong.
 - The checklist measures completeness, not correctness.
 - The evaluation is very small and says little about accuracy on real notes. Notes in languages other than English are untested.
 - A person must review every report before filing it. No time savings were measured.
