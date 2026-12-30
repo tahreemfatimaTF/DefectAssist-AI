@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Detailed: duplicate order",
+    "notes": "Testing the made-up Pineleaf Books shop, build 4.2.1, Firefox 128 on Windows 11. Added one paperback to the cart, went to checkout, then double clicked Place Order. Got two identical orders in the order history and two confirmation messages. Should only create one order. Happened 4 out of 5 tries.",
+    "present": {
+      "steps_to_reproduce": [
+        "cart",
+        "checkout",
+        "double"
+      ],
+      "expected_result": [
+        "one order"
+      ],
+      "actual_result": [
+        "two"
+      ],
+      "environment": [
+        "firefox",
+        "windows"
+      ],
+      "version": [
+        "4.2.1"
+      ],
+      "frequency": [
+        "4",
+        "5"
+      ]
+    },
+    "absent": []
+  },
+  {
+    "name": "Vague: export hangs",
+    "notes": "export thing in the fictional Moss Ledger app is broken again, sometimes it just hangs with the spinner going forever. pretty slow too. needs fixing asap",
+    "present": {
+      "actual_result": [
+        "hang"
+      ],
+      "frequency": [
+        "sometimes"
+      ]
+    },
+    "absent": [
+      "steps_to_reproduce",
+      "expected_result",
+      "environment",
+      "version"
+    ]
+  },
+  {
+    "name": "Partial: lost profile photo",
+    "notes": "Kestrel Fitness demo app on an Android 14 emulator. Opened Profile, picked a new photo, hit Save and rotated the device while it was uploading. App closed itself and after reopening the old photo was back. Not sure if this was build 77 or 78. Only tried it once.",
+    "present": {
+      "steps_to_reproduce": [
+        "profile",
+        "photo",
+        "save",
+        "rotat"
+      ],
+      "actual_result": [
+        "closed"
+      ],
+      "environment": [
+        "android 14"
+      ],
+      "frequency": [
+        "once"
+      ]
+    },
+    "absent": [
+      "expected_result"
+    ]
+  },
+  {
+    "name": "Held-out: stale search filter",
+    "held_out": true,
+    "notes": "Invented Tidepool Recipes site, version 2.0.3, Chrome 131 on macOS 15. Searched for soup, ticked the Vegan filter, opened a recipe, then pressed the browser Back button. Filter box still looks ticked but the results include beef soup. Expected the Vegan filter to still apply. Happens every time. Reloading the page fixes it.",
+    "present": {
+      "steps_to_reproduce": [
+        "soup",
+        "vegan",
+        "back"
+      ],
+      "expected_result": [
+        "filter"
+      ],
+      "actual_result": [
+        "beef"
+      ],
+      "environment": [
+        "chrome 131",
+        "macos"
+      ],
+      "version": [
+        "2.0.3"
+      ],
+      "frequency": [
+        "every time"
+      ]
+    },
+    "absent": []
+  }
+]

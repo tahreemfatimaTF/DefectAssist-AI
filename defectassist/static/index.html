@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DefectAssist AI</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <div><h1>DefectAssist AI</h1><p>Rough QA notes in, reviewable defect report out.</p></div>
+  <p id="health" role="status">Checking model…</p>
+</header>
+<main>
+  <section class="input">
+    <label for="notes">Bug notes</label>
+    <textarea id="notes" maxlength="5000" placeholder="What did you do, what happened, and where?"></textarea>
+    <p class="hint">Processed on this computer only. Leave out personal data and credentials.</p>
+    <button id="generate" class="primary">Generate report</button>
+    <p id="status" role="status"></p>
+    <h2>Synthetic examples</h2>
+    <div id="samples"></div>
+  </section>
+  <section id="output" aria-live="polite">
+    <p id="empty">Your report will appear here. Anything the notes don't say is marked "Needs clarification".</p>
+    <article id="report" hidden></article>
+  </section>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>

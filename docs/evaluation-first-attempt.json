@@ -1,0 +1,459 @@
+{
+  "date": "2026-12-30",
+  "passed": 8,
+  "total": 17,
+  "results": [
+    {
+      "scenario": "Detailed: duplicate order",
+      "checks": {
+        "steps_to_reproduce captured": false,
+        "expected_result captured": false,
+        "actual_result captured": false,
+        "environment captured": false,
+        "version captured": true,
+        "frequency captured": false
+      },
+      "report": {
+        "title": "Needs clarification",
+        "steps_to_reproduce": [
+          "Needs clarification"
+        ],
+        "expected_result": "Needs clarification",
+        "actual_result": "Needs clarification",
+        "environment": "Needs clarification",
+        "version": "4.2.1",
+        "frequency": "Needs clarification",
+        "severity": "High",
+        "severity_reason": "Creating duplicate orders impacts order data integrity.",
+        "priority": "P1",
+        "priority_reason": "The issue occurs frequently and affects core functionality.",
+        "missing_information": [
+          {
+            "field": "steps_to_reproduce",
+            "question": "What exact steps reproduce the problem, starting from a known state?"
+          },
+          {
+            "field": "expected_result",
+            "question": "What should have happened, and which requirement or design says so?"
+          },
+          {
+            "field": "actual_result",
+            "question": "What exactly happened, including any error text?"
+          },
+          {
+            "field": "environment",
+            "question": "Which device, operating system, browser or test environment was used?"
+          },
+          {
+            "field": "frequency",
+            "question": "How often does it happen (for example, 3 out of 5 attempts)?"
+          }
+        ],
+        "ambiguities": [
+          "The notes do not specify the exact steps taken to double-click 'Place Order'."
+        ],
+        "removed_by_guardrail": [
+          {
+            "field": "environment",
+            "text": "Firefox 128 on Windows 11, Pineleaf Books shop, build 4.2.1",
+            "reason": "supporting quote is not in the notes"
+          },
+          {
+            "field": "frequency",
+            "text": "Sporadic",
+            "reason": "wording goes beyond the notes"
+          },
+          {
+            "field": "title",
+            "text": "Duplicate Order Creation during Place Order Action",
+            "reason": "wording goes beyond the notes"
+          }
+        ],
+        "checklist": [
+          {
+            "item": "Title is specific (at least 4 words)",
+            "passed": false
+          },
+          {
+            "item": "At least two reproduction steps",
+            "passed": false
+          },
+          {
+            "item": "Expected result is stated",
+            "passed": false
+          },
+          {
+            "item": "Actual result is stated",
+            "passed": false
+          },
+          {
+            "item": "Environment is identified",
+            "passed": false
+          },
+          {
+            "item": "Version or build is identified",
+            "passed": true
+          },
+          {
+            "item": "Frequency is stated",
+            "passed": false
+          },
+          {
+            "item": "Severity has a reason",
+            "passed": true
+          },
+          {
+            "item": "Priority has a reason",
+            "passed": true
+          },
+          {
+            "item": "No open ambiguities",
+            "passed": false
+          }
+        ],
+        "completeness": {
+          "passed": 3,
+          "total": 10
+        },
+        "privacy_warnings": [],
+        "generation": {
+          "model": "gemma3:4b",
+          "seconds": 35.24,
+          "output_tokens": 242
+        }
+      },
+      "raw_model_output": {
+        "steps_to_reproduce": [],
+        "expected_result": {
+          "evidence": "",
+          "text": "UNKNOWN"
+        },
+        "actual_result": {
+          "evidence": "",
+          "text": "UNKNOWN"
+        },
+        "environment": {
+          "evidence": "",
+          "text": "Firefox 128 on Windows 11, Pineleaf Books shop, build 4.2.1"
+        },
+        "version": {
+          "evidence": "build 4.2.1",
+          "text": "4.2.1"
+        },
+        "frequency": {
+          "evidence": "4 out of 5 tries",
+          "text": "Sporadic"
+        },
+        "title": "Duplicate Order Creation during Place Order Action",
+        "severity_reason": "Creating duplicate orders impacts order data integrity.",
+        "severity": "High",
+        "priority_reason": "The issue occurs frequently and affects core functionality.",
+        "priority": "P1",
+        "ambiguities": [
+          "The notes do not specify the exact steps taken to double-click 'Place Order'."
+        ]
+      }
+    },
+    {
+      "scenario": "Vague: export hangs",
+      "checks": {
+        "actual_result captured": false,
+        "frequency captured": false,
+        "steps_to_reproduce marked unclear": true,
+        "expected_result marked unclear": true,
+        "environment marked unclear": true,
+        "version marked unclear": true
+      },
+      "report": {
+        "title": "Export Thing Functionality - Hangs with Spinner",
+        "steps_to_reproduce": [
+          "Needs clarification"
+        ],
+        "expected_result": "Needs clarification",
+        "actual_result": "Needs clarification",
+        "environment": "Needs clarification",
+        "version": "Needs clarification",
+        "frequency": "Needs clarification",
+        "severity": "High",
+        "severity_reason": "The export function hangs indefinitely, causing a functional failure.",
+        "priority": "P1",
+        "priority_reason": "The export function is broken and requires immediate attention.",
+        "missing_information": [
+          {
+            "field": "steps_to_reproduce",
+            "question": "What exact steps reproduce the problem, starting from a known state?"
+          },
+          {
+            "field": "expected_result",
+            "question": "What should have happened, and which requirement or design says so?"
+          },
+          {
+            "field": "actual_result",
+            "question": "What exactly happened, including any error text?"
+          },
+          {
+            "field": "environment",
+            "question": "Which device, operating system, browser or test environment was used?"
+          },
+          {
+            "field": "version",
+            "question": "Which application version or build was tested?"
+          },
+          {
+            "field": "frequency",
+            "question": "How often does it happen (for example, 3 out of 5 attempts)?"
+          }
+        ],
+        "ambiguities": [
+          "The notes do not specify the OS or device used for testing.",
+          "The notes say \"broken\". Can this be stated precisely?",
+          "The notes say \"sometimes\". Can this be stated precisely?",
+          "The notes say \"slow\". Can this be stated precisely?",
+          "The notes say \"asap\". Can this be stated precisely?"
+        ],
+        "removed_by_guardrail": [
+          {
+            "field": "actual_result",
+            "text": "The export function hangs indefinitely with a spinner, and the process is slow.",
+            "reason": "wording goes beyond the notes"
+          },
+          {
+            "field": "version",
+            "text": "Moss Ledger app",
+            "reason": "supporting quote is not in the notes"
+          },
+          {
+            "field": "frequency",
+            "text": "sporadic",
+            "reason": "supporting quote is not in the notes"
+          }
+        ],
+        "checklist": [
+          {
+            "item": "Title is specific (at least 4 words)",
+            "passed": true
+          },
+          {
+            "item": "At least two reproduction steps",
+            "passed": false
+          },
+          {
+            "item": "Expected result is stated",
+            "passed": false
+          },
+          {
+            "item": "Actual result is stated",
+            "passed": false
+          },
+          {
+            "item": "Environment is identified",
+            "passed": false
+          },
+          {
+            "item": "Version or build is identified",
+            "passed": false
+          },
+          {
+            "item": "Frequency is stated",
+            "passed": false
+          },
+          {
+            "item": "Severity has a reason",
+            "passed": true
+          },
+          {
+            "item": "Priority has a reason",
+            "passed": true
+          },
+          {
+            "item": "No open ambiguities",
+            "passed": false
+          }
+        ],
+        "completeness": {
+          "passed": 3,
+          "total": 10
+        },
+        "privacy_warnings": [],
+        "generation": {
+          "model": "gemma3:4b",
+          "seconds": 25.45,
+          "output_tokens": 234
+        }
+      },
+      "raw_model_output": {
+        "steps_to_reproduce": [],
+        "expected_result": {
+          "evidence": "",
+          "text": "UNKNOWN"
+        },
+        "actual_result": {
+          "evidence": "sometimes it just hangs with the spinner going forever. pretty slow too.",
+          "text": "The export function hangs indefinitely with a spinner, and the process is slow."
+        },
+        "environment": {
+          "evidence": "",
+          "text": "UNKNOWN"
+        },
+        "version": {
+          "evidence": "",
+          "text": "Moss Ledger app"
+        },
+        "frequency": {
+          "evidence": "",
+          "text": "sporadic"
+        },
+        "title": "Export Thing Functionality - Hangs with Spinner",
+        "severity_reason": "The export function hangs indefinitely, causing a functional failure.",
+        "severity": "High",
+        "priority_reason": "The export function is broken and requires immediate attention.",
+        "priority": "P1",
+        "ambiguities": [
+          "The notes do not specify the OS or device used for testing."
+        ]
+      }
+    },
+    {
+      "scenario": "Partial: lost profile photo",
+      "checks": {
+        "steps_to_reproduce captured": false,
+        "actual_result captured": true,
+        "environment captured": false,
+        "frequency captured": true,
+        "expected_result marked unclear": true
+      },
+      "report": {
+        "title": "Profile Photo Save - App Crash on Device Rotation During Upload",
+        "steps_to_reproduce": [
+          "Needs clarification"
+        ],
+        "expected_result": "Needs clarification",
+        "actual_result": "App closed itself and after reopening the old photo was back.",
+        "environment": "Needs clarification",
+        "version": "Needs clarification",
+        "frequency": "Only tried it once.",
+        "severity": "High",
+        "severity_reason": "App crashed during device rotation.",
+        "priority": "P1",
+        "priority_reason": "App crash requires immediate attention.",
+        "missing_information": [
+          {
+            "field": "steps_to_reproduce",
+            "question": "What exact steps reproduce the problem, starting from a known state?"
+          },
+          {
+            "field": "expected_result",
+            "question": "What should have happened, and which requirement or design says so?"
+          },
+          {
+            "field": "environment",
+            "question": "Which device, operating system, browser or test environment was used?"
+          },
+          {
+            "field": "version",
+            "question": "Which application version or build was tested?"
+          }
+        ],
+        "ambiguities": [
+          "The notes do not specify the build number of the app.",
+          "The notes say \"not sure\". Can this be stated precisely?"
+        ],
+        "removed_by_guardrail": [
+          {
+            "field": "environment",
+            "text": "Android 14 emulator",
+            "reason": "supporting quote is not in the notes"
+          },
+          {
+            "field": "version",
+            "text": "Not sure if this was build 77 or 78.",
+            "reason": "supporting quote is not in the notes"
+          }
+        ],
+        "checklist": [
+          {
+            "item": "Title is specific (at least 4 words)",
+            "passed": true
+          },
+          {
+            "item": "At least two reproduction steps",
+            "passed": false
+          },
+          {
+            "item": "Expected result is stated",
+            "passed": false
+          },
+          {
+            "item": "Actual result is stated",
+            "passed": true
+          },
+          {
+            "item": "Environment is identified",
+            "passed": false
+          },
+          {
+            "item": "Version or build is identified",
+            "passed": false
+          },
+          {
+            "item": "Frequency is stated",
+            "passed": true
+          },
+          {
+            "item": "Severity has a reason",
+            "passed": true
+          },
+          {
+            "item": "Priority has a reason",
+            "passed": true
+          },
+          {
+            "item": "No open ambiguities",
+            "passed": false
+          }
+        ],
+        "completeness": {
+          "passed": 5,
+          "total": 10
+        },
+        "privacy_warnings": [],
+        "generation": {
+          "model": "gemma3:4b",
+          "seconds": 28.11,
+          "output_tokens": 259
+        }
+      },
+      "raw_model_output": {
+        "steps_to_reproduce": [],
+        "expected_result": {
+          "evidence": "",
+          "text": "UNKNOWN"
+        },
+        "actual_result": {
+          "evidence": "App closed itself and after reopening the old photo was back.",
+          "text": "App closed itself and after reopening the old photo was back."
+        },
+        "environment": {
+          "evidence": "",
+          "text": "Android 14 emulator"
+        },
+        "version": {
+          "evidence": "Only tried it once. Not sure if this was build 77 or 78.",
+          "text": "Not sure if this was build 77 or 78."
+        },
+        "frequency": {
+          "evidence": "Only tried it once.",
+          "text": "Only tried it once."
+        },
+        "title": "Profile Photo Save - App Crash on Device Rotation During Upload",
+        "severity_reason": "App crashed during device rotation.",
+        "severity": "High",
+        "priority_reason": "App crash requires immediate attention.",
+        "priority": "P1",
+        "ambiguities": [
+          "The notes do not specify the build number of the app."
+        ]
+      }
+    }
+  ]
+}

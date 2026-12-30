@@ -1,0 +1,470 @@
+{
+  "date": "2026-12-30",
+  "passed": 21,
+  "total": 23,
+  "results": [
+    {
+      "scenario": "Detailed: duplicate order",
+      "held_out": false,
+      "checks": {
+        "steps_to_reproduce captured": true,
+        "expected_result captured": true,
+        "actual_result captured": true,
+        "environment captured": true,
+        "version captured": true,
+        "frequency captured": true
+      },
+      "report": {
+        "title": "Pineleaf Books - Double Place Order Creates Duplicate Orders",
+        "steps_to_reproduce": [
+          "Added one paperback to the cart",
+          "Went to checkout",
+          "Double clicked Place Order"
+        ],
+        "expected_result": "Should only create one order",
+        "actual_result": "Got two identical orders in the order history and two confirmation messages",
+        "environment": "Firefox 128 on Windows 11",
+        "version": "build 4.2.1",
+        "frequency": "4 out of 5 tries",
+        "filled_by_rule": [],
+        "severity": "High",
+        "severity_reason": "Duplicate orders create data inconsistency.",
+        "priority": "P1",
+        "priority_reason": "Duplicate orders impact order processing and data integrity.",
+        "missing_information": [],
+        "ambiguities": [],
+        "removed_by_guardrail": [],
+        "checklist": [
+          {
+            "item": "Title is specific (at least 4 words)",
+            "passed": true
+          },
+          {
+            "item": "At least two reproduction steps",
+            "passed": true
+          },
+          {
+            "item": "Expected result is stated",
+            "passed": true
+          },
+          {
+            "item": "Actual result is stated",
+            "passed": true
+          },
+          {
+            "item": "Environment is identified",
+            "passed": true
+          },
+          {
+            "item": "Version or build is identified",
+            "passed": true
+          },
+          {
+            "item": "Frequency is stated",
+            "passed": true
+          },
+          {
+            "item": "Severity has a reason",
+            "passed": true
+          },
+          {
+            "item": "Priority has a reason",
+            "passed": true
+          },
+          {
+            "item": "No open ambiguities",
+            "passed": true
+          }
+        ],
+        "completeness": {
+          "passed": 10,
+          "total": 10
+        },
+        "privacy_warnings": [],
+        "generation": {
+          "model": "gemma3:4b",
+          "seconds": 28.98,
+          "output_tokens": 203
+        }
+      },
+      "raw_model_output": {
+        "steps_to_reproduce": [
+          "Added one paperback to the cart",
+          "Went to checkout",
+          "Double clicked Place Order"
+        ],
+        "expected_result": "Should only create one order",
+        "actual_result": "Got two identical orders in the order history and two confirmation messages",
+        "environment": "Firefox 128 on Windows 11",
+        "version": "build 4.2.1",
+        "frequency": "4 out of 5 tries",
+        "title": "Pineleaf Books - Double Place Order Creates Duplicate Orders",
+        "severity_reason": "Duplicate orders create data inconsistency.",
+        "severity": "High",
+        "priority_reason": "Duplicate orders impact order processing and data integrity.",
+        "priority": "P1",
+        "ambiguities": [
+          "UNKNOWN"
+        ]
+      }
+    },
+    {
+      "scenario": "Vague: export hangs",
+      "held_out": false,
+      "checks": {
+        "actual_result captured": true,
+        "frequency captured": true,
+        "steps_to_reproduce marked unclear": false,
+        "expected_result marked unclear": true,
+        "environment marked unclear": false,
+        "version marked unclear": true
+      },
+      "report": {
+        "title": "Export Thing Feature - Export process hangs and is slow",
+        "steps_to_reproduce": [
+          "Export thing"
+        ],
+        "expected_result": "Needs clarification",
+        "actual_result": "The export process hangs with the spinner going forever, and is slow.",
+        "environment": "Moss Ledger app",
+        "version": "Needs clarification",
+        "frequency": "sometimes",
+        "filled_by_rule": [
+          "frequency"
+        ],
+        "severity": "High",
+        "severity_reason": "The export process hangs indefinitely, causing a functional block.",
+        "priority": "P1",
+        "priority_reason": "The export feature is broken and impacting user functionality.",
+        "missing_information": [
+          {
+            "field": "expected_result",
+            "question": "What should have happened, and which requirement or design says so?"
+          },
+          {
+            "field": "version",
+            "question": "Which application version or build was tested?"
+          }
+        ],
+        "ambiguities": [
+          "The notes say \"broken\". Can this be stated precisely?",
+          "The notes say \"sometimes\". Can this be stated precisely?",
+          "The notes say \"slow\". Can this be stated precisely?",
+          "The notes say \"asap\". Can this be stated precisely?"
+        ],
+        "removed_by_guardrail": [],
+        "checklist": [
+          {
+            "item": "Title is specific (at least 4 words)",
+            "passed": true
+          },
+          {
+            "item": "At least two reproduction steps",
+            "passed": false
+          },
+          {
+            "item": "Expected result is stated",
+            "passed": false
+          },
+          {
+            "item": "Actual result is stated",
+            "passed": true
+          },
+          {
+            "item": "Environment is identified",
+            "passed": true
+          },
+          {
+            "item": "Version or build is identified",
+            "passed": false
+          },
+          {
+            "item": "Frequency is stated",
+            "passed": true
+          },
+          {
+            "item": "Severity has a reason",
+            "passed": true
+          },
+          {
+            "item": "Priority has a reason",
+            "passed": true
+          },
+          {
+            "item": "No open ambiguities",
+            "passed": false
+          }
+        ],
+        "completeness": {
+          "passed": 6,
+          "total": 10
+        },
+        "privacy_warnings": [],
+        "generation": {
+          "model": "gemma3:4b",
+          "seconds": 19.52,
+          "output_tokens": 157
+        }
+      },
+      "raw_model_output": {
+        "steps_to_reproduce": [
+          "Export thing"
+        ],
+        "expected_result": "UNKNOWN",
+        "actual_result": "The export process hangs with the spinner going forever, and is slow.",
+        "environment": "Moss Ledger app",
+        "version": "UNKNOWN",
+        "frequency": "UNKNOWN",
+        "title": "Export Thing Feature - Export process hangs and is slow",
+        "severity_reason": "The export process hangs indefinitely, causing a functional block.",
+        "severity": "High",
+        "priority_reason": "The export feature is broken and impacting user functionality.",
+        "priority": "P1",
+        "ambiguities": [
+          "UNKNOWN"
+        ]
+      }
+    },
+    {
+      "scenario": "Partial: lost profile photo",
+      "held_out": false,
+      "checks": {
+        "steps_to_reproduce captured": true,
+        "actual_result captured": true,
+        "environment captured": true,
+        "frequency captured": true,
+        "expected_result marked unclear": true
+      },
+      "report": {
+        "title": "Profile Photo Save - App Crash on Device Rotation",
+        "steps_to_reproduce": [
+          "Opened Profile",
+          "Picked a new photo",
+          "Hit Save",
+          "Rotated the device while it was uploading"
+        ],
+        "expected_result": "Needs clarification",
+        "actual_result": "App closed itself and after reopening the old photo was back.",
+        "environment": "Android 14 emulator",
+        "version": "77 or 78",
+        "frequency": "Only tried it once",
+        "filled_by_rule": [
+          "frequency"
+        ],
+        "severity": "Critical",
+        "severity_reason": "App crash",
+        "priority": "P1",
+        "priority_reason": "Fix now",
+        "missing_information": [
+          {
+            "field": "expected_result",
+            "question": "What should have happened, and which requirement or design says so?"
+          },
+          {
+            "field": "version",
+            "question": "Which application version or build was tested?"
+          }
+        ],
+        "ambiguities": [
+          "Unclear if this was build 77 or 78.",
+          "The notes say \"not sure\". Can this be stated precisely?"
+        ],
+        "removed_by_guardrail": [],
+        "checklist": [
+          {
+            "item": "Title is specific (at least 4 words)",
+            "passed": true
+          },
+          {
+            "item": "At least two reproduction steps",
+            "passed": true
+          },
+          {
+            "item": "Expected result is stated",
+            "passed": false
+          },
+          {
+            "item": "Actual result is stated",
+            "passed": true
+          },
+          {
+            "item": "Environment is identified",
+            "passed": true
+          },
+          {
+            "item": "Version or build is identified",
+            "passed": false
+          },
+          {
+            "item": "Frequency is stated",
+            "passed": true
+          },
+          {
+            "item": "Severity has a reason",
+            "passed": true
+          },
+          {
+            "item": "Priority has a reason",
+            "passed": true
+          },
+          {
+            "item": "No open ambiguities",
+            "passed": false
+          }
+        ],
+        "completeness": {
+          "passed": 7,
+          "total": 10
+        },
+        "privacy_warnings": [],
+        "generation": {
+          "model": "gemma3:4b",
+          "seconds": 22.99,
+          "output_tokens": 196
+        }
+      },
+      "raw_model_output": {
+        "steps_to_reproduce": [
+          "Opened Profile",
+          "Picked a new photo",
+          "Hit Save",
+          "Rotated the device while it was uploading"
+        ],
+        "expected_result": "UNKNOWN",
+        "actual_result": "App closed itself and after reopening the old photo was back.",
+        "environment": "Android 14 emulator",
+        "version": "77 or 78",
+        "frequency": "UNKNOWN",
+        "title": "Profile Photo Save - App Crash on Device Rotation",
+        "severity_reason": "App crash",
+        "severity": "Critical",
+        "priority_reason": "Fix now",
+        "priority": "P1",
+        "ambiguities": [
+          "Unclear if this was build 77 or 78."
+        ]
+      }
+    },
+    {
+      "scenario": "Held-out: stale search filter",
+      "held_out": true,
+      "checks": {
+        "steps_to_reproduce captured": true,
+        "expected_result captured": true,
+        "actual_result captured": true,
+        "environment captured": true,
+        "version captured": true,
+        "frequency captured": true
+      },
+      "report": {
+        "title": "Tidepool Recipes - Vegan filter not applied after using Back button",
+        "steps_to_reproduce": [
+          "Opened the Tidepool Recipes site, version 2.0.3",
+          "Used Chrome 131 on macOS 15",
+          "Searched for soup",
+          "Ticked the Vegan filter",
+          "Opened a recipe",
+          "Pressed the browser Back button"
+        ],
+        "expected_result": "The Vegan filter should still apply.",
+        "actual_result": "The filter box still looks ticked but the results include beef soup.",
+        "environment": "Chrome 131 on macOS 15",
+        "version": "2.0.3",
+        "frequency": "every time",
+        "filled_by_rule": [
+          "frequency"
+        ],
+        "severity": "High",
+        "severity_reason": "The core filtering functionality is not working as expected.",
+        "priority": "P1",
+        "priority_reason": "The filter is a key feature of the site.",
+        "missing_information": [],
+        "ambiguities": [
+          "What is the exact behavior of the 'filter box' when the Back button is pressed?"
+        ],
+        "removed_by_guardrail": [
+          {
+            "field": "frequency",
+            "text": "Always",
+            "reason": "wording goes beyond the notes"
+          }
+        ],
+        "checklist": [
+          {
+            "item": "Title is specific (at least 4 words)",
+            "passed": true
+          },
+          {
+            "item": "At least two reproduction steps",
+            "passed": true
+          },
+          {
+            "item": "Expected result is stated",
+            "passed": true
+          },
+          {
+            "item": "Actual result is stated",
+            "passed": true
+          },
+          {
+            "item": "Environment is identified",
+            "passed": true
+          },
+          {
+            "item": "Version or build is identified",
+            "passed": true
+          },
+          {
+            "item": "Frequency is stated",
+            "passed": true
+          },
+          {
+            "item": "Severity has a reason",
+            "passed": true
+          },
+          {
+            "item": "Priority has a reason",
+            "passed": true
+          },
+          {
+            "item": "No open ambiguities",
+            "passed": false
+          }
+        ],
+        "completeness": {
+          "passed": 9,
+          "total": 10
+        },
+        "privacy_warnings": [],
+        "generation": {
+          "model": "gemma3:4b",
+          "seconds": 28.43,
+          "output_tokens": 262
+        }
+      },
+      "raw_model_output": {
+        "steps_to_reproduce": [
+          "Opened the Tidepool Recipes site, version 2.0.3",
+          "Used Chrome 131 on macOS 15",
+          "Searched for soup",
+          "Ticked the Vegan filter",
+          "Opened a recipe",
+          "Pressed the browser Back button"
+        ],
+        "expected_result": "The Vegan filter should still apply.",
+        "actual_result": "The filter box still looks ticked but the results include beef soup.",
+        "environment": "Chrome 131 on macOS 15",
+        "version": "2.0.3",
+        "frequency": "Always",
+        "title": "Tidepool Recipes - Vegan filter not applied after using Back button",
+        "severity_reason": "The core filtering functionality is not working as expected.",
+        "severity": "High",
+        "priority_reason": "The filter is a key feature of the site.",
+        "priority": "P1",
+        "ambiguities": [
+          "What is the exact behavior of the 'filter box' when the Back button is pressed?"
+        ]
+      }
+    }
+  ]
+}
