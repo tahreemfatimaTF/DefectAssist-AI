@@ -6,6 +6,13 @@ DefectAssist AI turns rough QA bug notes into structured defect reports. It runs
 
 **Purpose:** testers often jot down notes that leave out the version, the expected result or the exact steps. Asking an AI to tidy them up can hide those gaps behind plausible guesses. DefectAssist checks the AI's answer against the original notes and marks what is absent as **Needs clarification**.
 
+## QA use cases
+
+- **Exploratory testing:** turn quick session notes into a draft report while the details are fresh.
+- **Before filing:** see which facts are missing, such as the version or expected result, and answer those questions first.
+- **Report review:** use the checklist and ambiguity flags to compare a report's completeness against a fixed standard.
+- **Moving to a bug tracker:** export the reviewed report as Markdown or JSON. There is no direct tracker integration.
+
 ## Features
 
 - Drafts the title, reproduction steps, expected and actual results, environment, version and frequency.
@@ -161,6 +168,8 @@ Measured on 2026-12-30 with `gemma3:4b` running on CPU only, one run per scenari
 The reports and raw model answers are in [docs/evaluation.json](docs/evaluation.json). The [first](docs/evaluation-first-attempt.json) and [second](docs/evaluation-second-attempt.json) attempts are kept too.
 
 All 22 automated tests passed locally on Windows with Python 3.13.
+
+On 30 December 2026, all 4 GitHub Actions jobs also passed.
 
 ## CI status
 
